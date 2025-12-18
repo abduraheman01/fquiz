@@ -1,0 +1,4 @@
+Type,Question,Answer,Option1,Option2,Option3
+MCQ,What is 2+2?,4,3,5,6
+MCQ,What is the capital of France?,Paris,London,Berlin,Rome
+Display,Please read the following paragraph carefully.,,,
